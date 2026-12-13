@@ -1,0 +1,63 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: aqua;
+    padding: 20px;
+    height: 150px;
+    
+}
+nav{
+    display: flex;
+    justify-content: flex-end;
+}
+ul{
+    display:flex;
+    justify-content: space-between;
+    gap: 20px;
+    list-style: none;
+}
+button{
+   background:linear-gradient(white, rgb(180, 178, 178));
+   padding: 10px;
+   width: auto;
+   border-radius: 10px;
+}
+.page{
+    padding: 20px;
+}
+.text-page{
+    font-size: 40px;
+}
+.image-page{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+img{
+    width: 300px;
+    height: 200px;
+    margin-bottom: 100px;
+
+}
+.text2-page{
+    padding: 10px;
+    background-color: aquamarine;
+}
+.text3-page{
+    padding: 10px;
+    background-color: bisque;
+}
+.text4-page{
+   padding: 10px;
+    background-color: aqua;
+}
+.clicks{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 10px;
+}

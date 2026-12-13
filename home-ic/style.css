@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    display:flex;
+    margin: auto;
+    
+    gap: 35px;
+}
+.image{
+    width: 75px;
+    height: auto;
+}
+p{
+    font-size: 20px;
+    color: #333;
+    margin-top: 20px;
+} 
+button{
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: green;
+    color: #fff;
+    
+}
+h2{
+    font-size: 25px;
+    color: #00b1e7;;
+    margin-top: 10px;
+}
+ul{
+    display: flex;
+    gap: 35px;
+}

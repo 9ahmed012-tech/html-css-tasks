@@ -1,0 +1,103 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 30px;
+}
+header nav {
+    display: flex;
+    justify-content: space-between;
+}
+header nav ul {
+  display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+}
+.buttons-1{
+    display: flex;
+    justify-content: space-around;
+   gap: 30px;
+ }
+h1{
+ color: blue;
+}
+.btn2{
+    background-color: blue;
+    color: white;
+}
+.home-page{
+    background-color: blue;
+    color: white;
+    display: flex;
+    width: 1270px;
+    height: 900px;
+    margin-top: 15px;
+}
+.home-page img{
+    width: 400px;
+    height: 400px;
+    margin-left:50%;
+    border-radius: 50%;
+}
+.home-text p{
+
+}
+.btn3{
+    background-color: white;
+    color: blue;
+}
+.btn4{
+    background-color: blue;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

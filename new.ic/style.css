@@ -1,0 +1,127 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.page{
+    background-image: url(image/Doctor.jpg);
+    background-size: 1250px 500px;
+    margin: 0px;
+    padding: 20px ;
+}
+header{
+    display: flex;
+    padding: 0 40px;
+    margin: 0;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav{
+   display: flex;
+   padding: 0;
+    justify-content: space-between;
+    gap: 20px;
+}
+header ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    gap: 30px;
+    
+}
+header ul li a{
+text-decoration: none;
+font-weight: 500;
+}
+.btn1{
+    background-color: #808080;
+    color:rgb(255, 128, 0);
+    border-radius: 10%;
+    width: 90px;
+    font-size: 20px;
+}
+.btn2{
+    background-color: rgb(255, 128, 0);
+    color: white;
+    border-radius: 10%;
+    width: 100px;
+    font-size: 20px;
+    
+}
+.Hero{
+    margin-top: 70px;
+}
+.Hero p:first-child{
+    color: rgb(255, 128, 0);
+}
+h2{
+    font-size: 60px;
+}
+h2+p{
+    color: #3f3d3d;
+}
+.btn3{
+    color: rgb(255, 128, 0);
+}
+.bt.n1,.btn2,.btn3:active{
+    transform: scale(0.95);
+}
+.p1{
+    color: rgb(255, 128, 0);
+}
+
+Cards{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 90px;
+    
+}
+.card1,
+.card2,
+.card3,
+.card4{
+    width: 190px;
+    height: 220px;
+    padding: 30px;
+    background-color:rgb(205, 190, 190);
+
+}
+.card3{
+    background-color: rgb(255, 128, 0);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

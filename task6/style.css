@@ -1,0 +1,162 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+nav{
+    margin: 30px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    
+}
+nav a{
+    text-decoration: none;
+    
+}
+nav button{
+    background-color: rgb(42, 205, 113);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+}
+.Hero{
+    
+    background-color: rgb(243, 241, 241);
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    gap: 30px;
+    padding: 40px 0;
+}
+.Hero h1{
+    font-size: 40px;
+    margin: 20px 100px;
+}
+.Hero h2{
+    font-size: 33px;
+    color:rgb(31, 176, 31);
+    margin: 20px 100px;
+}
+.Hero p{
+    font-size: 18px;
+    color: #555;
+    margin: 20px 100px;
+}
+.Hero button{
+    background-color: rgb(42, 205, 113);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+    margin: 15px 100px;
+    cursor: pointer;
+}
+.Hero-image .image-1{ 
+   margin-right: 100px;
+    width: 390px;
+    height: auto;
+}
+.dots-container {
+    text-align: center;
+    background-color: rgb(243, 241, 241);
+    padding-bottom: 20px;
+}
+.dots-container .image-2{
+    width: 40px;
+    height: auto;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px 0;
+    margin: 20px 100px;
+}
+.main-text-1 h1{
+    font-size: 30px;
+    color: rgb(79, 77, 77);
+    margin-left: 100px;
+    
+}
+.main-text-1 p{
+    font-size: 18px;
+    color: #555;
+}
+.main-image-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 110px;
+}
+.main-text-2 h1{
+    font-size: 30px;
+    color: rgb(79, 77, 77);
+    margin-left: 100px;
+    
+}
+.main-text-2 h2{
+    font-size: 30px;
+    color: #555;
+    margin-left: 185px;
+}
+.main-text-2 p{
+    font-size: 12px;
+    color: #555;
+    margin-left: 220px;
+}
+.icons{
+    display: flex;
+    width: 100px 300px;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+.icon-1{
+    width: 220px;
+    height: 250px;
+    padding: 50px;
+    box-shadow: 0px 0px 10px rgb(154, 142, 142);
+}
+.icon-2{
+    width: 220px;
+    height: 250px;
+    padding: 50px;
+    box-shadow: 0px 0px 10px rgb(154, 142, 142);
+}
+.icon-3{
+    width: 220px;
+    height: 250px;
+    padding: 50px;
+    box-shadow: 0px 0px 10px rgb(154, 142, 142);
+}
+.icons img{
+    width: 100px;
+    height: 100px;
+}
+.icons h3{
+    font-size: 20px;
+    color: rgb(79, 77, 77);
+    margin-top: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
